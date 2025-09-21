@@ -19,7 +19,7 @@ This work is a hybrid of **art** and **design**:
 
 The chosen phenomenon is the **tide**, caused by gravitational forces from the moon and sun. Tides are cyclical, rhythmic, and deeply connected to time—making them ideal for temporal visualization.
 
-The dataset used contains hourly tidal height measurements for Hong Kong throughout 1.2025.
+The dataset used contains hourly tidal height measurements for Hong Kong throughout Jan.2025.
 
 ---
 

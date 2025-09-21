@@ -14,7 +14,7 @@ This work is a fusion of **art** and **design**:
 
 ## 🌍 What Natural Phenomenon?
 
-The animation visualizes the **tide**, a natural phenomenon caused by gravitational forces from the moon and sun. The data used reflects actual tidal heights in Hong Kong throughout 2025.
+The animation visualizes the **tide**, a natural phenomenon caused by gravitational forces from the moon and sun. The data used reflects actual tidal heights in Hong Kong throughout Jan 2025.
 
 ---
 
